@@ -1,0 +1,31 @@
+/* Hide Google AI Overview - Targeted Selectors */
+
+/* Target the AI Overview using the specific jscontroller that controls it */
+div[jscontroller="EYwa3d"] {
+  display: none !important;
+}
+
+/* Target by the combination of classes unique to AI Overview */
+div.EyBRub.jUja0e {
+  display: none !important;
+}
+
+/* Target the parent wrapper that contains AI Overview */
+div.hdzaWe:has(div[jscontroller="EYwa3d"]) {
+  display: none !important;
+}
+
+/* Target by jsname if available */
+div[jsname="dEwkXc"] {
+  display: none !important;
+}
+
+/* Fallback: Hide the container with specific structure */
+div.YzCcne:has(.EyBRub) {
+  display: none !important;
+}
+
+/* Hide the Kevs9 container that wraps AI Overview */
+div.Kevs9.SLPe5b:has(div[jscontroller="EYwa3d"]) {
+  display: none !important;
+}
